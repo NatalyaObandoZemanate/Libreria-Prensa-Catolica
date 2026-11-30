@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscar | Librería Prensa Católica</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="mejoras.css">
+</head>
+<body data-pagina="busqueda">
+
+<main class="pagina-busqueda">
+
+    <h1 class="titulo-productos">EXPLORA</h1>
+
+    <form class="buscador" id="formBusqueda" role="search">
+        <label for="bq" class="solo-lectores">Buscar productos</label>
+        <input type="search" id="bq" placeholder="Busca libros de santos, biblias y rosarios…" autocomplete="off">
+        <button type="submit" class="buscador-boton" aria-label="Buscar">
+            <span class="search-icon" aria-hidden="true"></span>
+        </button>
+    </form>
+
+    <div class="busqueda-layout">
+
+        <aside class="sugerencias" aria-label="Ayuda para buscar">
+            <div>
+                <h2>Búsquedas populares</h2>
+                <div class="chips" id="bPopulares">
+                    <button type="button" class="chip" data-q="Biblia">Biblia</button>
+                    <button type="button" class="chip" data-q="Cristo">Cristo</button>
+                    <button type="button" class="chip" data-q="Virgen">Virgen</button>
+                    <button type="button" class="chip" data-q="Escapulario">Escapulario</button>
+                    <button type="button" class="chip" data-q="San José">San José</button>
+                </div>
+            </div>
+            <div>
+                <h2>Categorías</h2>
+                <ul class="lista-categorias" id="bCategorias"></ul>
+            </div>
+            <a href="productos.html" class="boton-secundario">EXPLORAR TODO</a>
+        </aside>
+
+        <section class="resultados" aria-label="Resultados de búsqueda">
+            <p class="mensaje-busqueda" id="bMensaje" role="status" aria-live="polite"></p>
+            <button type="button" class="enlace-simple sugerencia-btn" id="bSugerencia" hidden></button>
+            <div class="lista-productos" id="resultadosBusqueda"></div>
+        </section>
+
+    </div>
+</main>
+
+    <script src="datos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

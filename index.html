@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Librería Prensa Católica</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="mejoras.css">
+</head>
+<body data-pagina="inicio">
+
+<main>
+
+    <section class="carrusel" aria-roledescription="carrusel" aria-label="Imágenes destacadas">
+        <button class="flecha izquierda" type="button" aria-label="Imagen anterior">&#10094;</button>
+
+        <div class="contenedor-imagen">
+            <img id="imagenCarrusel" src="imagenes/banner1.png" alt="Una religiosa organiza los estantes de la Librería Prensa Católica">
+        </div>
+
+        <button class="flecha derecha" type="button" aria-label="Imagen siguiente">&#10095;</button>
+    </section>
+
+    <!-- Los puntos indicadores se generan según los banners de datos.js -->
+    <div class="indicadores" id="indicadores"></div>
+
+    <section class="presentacion">
+        <h1>LIBRERÍA PRENSA CATÓLICA</h1>
+        <p>Libros, Biblias y artículos religiosos</p>
+    </section>
+
+    <div class="contenedor-boton">
+        <a href="productos.html" class="boton-productos">VER PRODUCTOS</a>
+    </div>
+
+    <!-- SOBRE NOSOTROS -->
+    <section class="sobre-nosotros">
+        <div class="sobre-nosotros-contenido">
+            <div class="sobre-nosotros-texto">
+                <h2>SOBRE NOSOTROS</h2>
+                <p>
+                    La Librería Prensa Católica, gestionada por las Religiosas
+                    de la Comunicación Social, es un espacio dedicado a la
+                    evangelización y a la formación espiritual.
+                </p>
+                <p>
+                    Nuestro propósito es ofrecer a cada persona que nos visita
+                    herramientas que fortalezcan su fe y alimenten su vida interior.
+                </p>
+                <p>
+                    Ponemos a disposición una amplia variedad de productos como
+                    novenas, plegables, tarjetas laminadas y mucho más. Además,
+                    distribuimos artículos de otras editoriales reconocidas,
+                    siempre con el fin de llevar el mensaje del Evangelio.
+                </p>
+                <p>
+                    En nuestra librería, cada recurso está pensado para acompañarte
+                    en tu camino de fe. ¡Te esperamos con los brazos abiertos!
+                </p>
+            </div>
+            <div class="sobre-nosotros-imagen">
+                <img src="imagenes/religiosas.png" alt="Religiosas de la Comunicación Social">
+            </div>
+        </div>
+    </section>
+
+    <!-- TE PUEDE INTERESAR -->
+    <section class="te-puede-interesar">
+        <h2>Te puede interesar</h2>
+        <div class="interes-contenido">
+            <div class="interes-imagen">
+                <img src="imagenes/sagrada-familia.jpg" alt="El Pilar Sagrado de la Sagrada Familia">
+            </div>
+            <div class="interes-texto">
+                <p>
+                    El Pilar Sagrado de la Sagrada Familia representa la
+                    fortaleza espiritual del hogar cristiano, inspirado en
+                    el ejemplo de Jesús, María y José. Es un llamado a edificar
+                    nuestras familias sobre la fe, el amor y la oración,
+                    imitando las virtudes de la Sagrada Familia de Nazaret.
+                </p>
+                <a href="detalleProducto.html?id=pilar-sagrada-familia" class="ver-mas">VER MÁS</a>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+    <script src="datos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
