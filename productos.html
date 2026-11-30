@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos | Librería Prensa Católica</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="mejoras.css">
+</head>
+<body data-pagina="productos">
+
+<main class="pagina-productos">
+
+    <h1 class="titulo-productos">PRODUCTOS</h1>
+
+    <form class="filtros" id="formFiltros" role="search" aria-label="Filtrar productos">
+
+        <div class="filtro-buscar">
+            <label for="fq">Buscar producto</label>
+            <input type="search" id="fq" placeholder="Ej: biblia, cristo, virgen, escapulario…" autocomplete="off">
+        </div>
+
+        <div class="filtro-grupo">
+            <span class="filtro-etiqueta" id="catEtiqueta">Categoría</span>
+            <div class="chips" id="fchips" role="group" aria-labelledby="catEtiqueta"></div>
+        </div>
+
+        <div class="filtros-fila">
+            <div class="filtro-grupo">
+                <label for="fprecio">Precio máximo: <output id="fprecioVal" for="fprecio">sin límite</output></label>
+                <input type="range" id="fprecio" min="0" max="100000" step="1000" value="100000">
+            </div>
+
+            <div class="filtro-grupo">
+                <label for="forden">Ordenar por</label>
+                <select id="forden">
+                    <option value="relevancia">Relevancia</option>
+                    <option value="nombre">Nombre (A–Z)</option>
+                    <option value="precio-asc">Precio: menor a mayor</option>
+                    <option value="precio-desc">Precio: mayor a menor</option>
+                </select>
+            </div>
+
+            <label class="filtro-check">
+                <input type="checkbox" id="fdisp"> Solo disponibles
+            </label>
+
+            <button type="button" class="boton-secundario" id="flimpiar">Limpiar filtros</button>
+        </div>
+    </form>
+
+    <p class="resumen-productos" id="resumenProductos" role="status" aria-live="polite"></p>
+
+    <section class="lista-productos" id="listaProductos" aria-label="Lista de productos"></section>
+
+    <div class="estado-vacio" id="sinResultados" hidden>
+        <p id="sinResultadosTexto"></p>
+        <button type="button" class="enlace-simple" id="btnSugerencia" hidden></button>
+        <button type="button" class="boton-principal" id="btnLimpiar2">VER TODOS LOS PRODUCTOS</button>
+    </div>
+
+</main>
+
+    <script src="datos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
